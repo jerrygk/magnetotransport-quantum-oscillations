@@ -1,0 +1,12 @@
+# Configuration for the checks. This is not an installable package.
+
+[tool.notebook]
+package = "quantum_oscillations"
+notebooks = [
+    { builder = "tools/build_01.py", notebook = "01_demagnetisation_and_hall_staircase.ipynb" },
+    { builder = "tools/build_02.py", notebook = "02_transport_and_oscillation_methods.ipynb" },
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

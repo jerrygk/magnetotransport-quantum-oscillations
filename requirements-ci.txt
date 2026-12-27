@@ -1,0 +1,6 @@
+# Packages for the automated checks only. The full environment is environment.yml.
+numpy
+scipy
+matplotlib
+nbformat
+pytest

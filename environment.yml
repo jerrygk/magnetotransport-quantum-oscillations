@@ -1,0 +1,10 @@
+name: magnetotransport-quantum-oscillations
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyter
+  - pytest
